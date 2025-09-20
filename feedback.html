@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Mind - зворотній зв'язок</title>
+  <style>
+    .header__logo {
+      display: flex;
+      align-items: center;
+    }
+    img {
+      max-width: 100px;
+    }
+    .footer__info {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+   <!-- Header start -->
+   <header>
+    <div class="header__logo">
+      <a href="#!">
+        <img src="img/start-up_logo.svg" alt="Start-up logo">
+      </a>
+      <p>Зворотній зв'язок</p>
+    </div>
+  </header>
+  <!-- Header end -->
+  
+  <main>
+    <!-- Feedback start -->
+    <section id="feedback">
+      <h1>Зворотній зв’язок</h1>
+    
+      <form action="index.html" method="post">
+        <fieldset>
+          <legend>Персональна інформація</legend>
+    
+          <label for="fullname">Прізвище та ім'я:</label>
+          <input type="text" id="fullname" name="fullname" required>
+    
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required>
+    
+          <label for="age">Вік:</label>
+          <input type="number" id="age" name="age" min="1" max="120" required>
+    
+          <label for="education">Освіта:</label>
+          <select id="education" name="education" required>
+            <option value="">Оберіть освіту</option>
+            <option value="повна">Повна</option>
+            <option value="неповна">Неповна</option>
+            <option value="вища">Вища</option>
+            <option value="професійна">Професійна</option>
+          </select>
+    
+          <p>Інтереси:</p>
+          <label><input type="checkbox" name="interests" value="науковець"> Науковець</label>
+          <label><input type="checkbox" name="interests" value="інвестор"> Інвестор</label>
+          <label><input type="checkbox" name="interests" value="промоутер"> Промоутер</label>
+          <label><input type="checkbox" name="interests" value="держслужбовець"> Держслужбовець</label>
+        </fieldset>
+    
+        <label for="purpose">Мета зворотнього зв’язку:</label>
+        <select id="purpose" name="purpose" required>
+          <option value="">Оберіть мету</option>
+          <option value="співпраця">Співпраця</option>
+          <option value="скарга">Скарга на порушення права власності</option>
+          <option value="пропозиція">Пропозиція</option>
+          <option value="помилка">Наявність помилки</option>
+        </select>
+    
+        <label for="details">Детально:</label>
+        <textarea id="details" name="details" rows="6" cols="50" maxlength="500" placeholder="Опишіть детально..."></textarea>
+    
+        <label>
+          <input type="checkbox" name="consent" required>
+          Я даю згоду на обробку моїх персональних даних
+        </label>
+    
+        <div>
+          <button type="submit">Відправити</button>
+          <button type="reset">Очистити</button>
+        </div>
+      </form>
+    </section>
+    <!-- Feedback end -->
+  </main>
+  
+  <!-- Footer start -->
+  <footer>
+    <div class="footer__info">
+      <div>
+        <h4>Адреса</h4>
+        <p>вул. Здановська, 1<br>Київ, 01234, Україна</p>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p> +38 (066) 123-45-67<br> +38 (099) 987-65-43</p>
+      </div>
+      <div>
+        <h4>Email</h4>
+        <p>info@tmind.com<br>support@tmind.com</p>
+      </div>
+    </div>
+    <p>&copy; 2025 Task Mind. Всі права захищені.</p>
+  </footer>
+  <!-- Footer end -->
+</body>
+</html>
